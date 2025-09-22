@@ -1,5 +1,6 @@
 import React from "react"
 import Header from "@/components/header"
+import Harmoni from "@/components/projectLogo"
 
 
 export default function HomeLayout({
@@ -10,7 +11,7 @@ export default function HomeLayout({
 
     return (
         <div className="h-[100vh] w-[100vw]">
-            <Header />
+            <Header Component={<Harmoni />}/>
             {children}
         </div>
     )

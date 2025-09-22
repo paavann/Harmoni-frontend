@@ -43,7 +43,7 @@ export default function ActivityBar() {
   if(isLoading) {
     return (
       <div className="flex justify-center items-center w-full h-full overflow-y-auto bg-gray-50 text-gray-800">
-        <Spinner variant="ellipsis" className="h-20 w-20 text-green-400" />
+        <Spinner variant="circle" className="h-20 w-20 text-green-400" />
       </div>
     )    
   }

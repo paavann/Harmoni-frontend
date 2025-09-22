@@ -21,7 +21,7 @@ const getGreeting = () => {
     }
 }
 
-export default function Header() {
+export default function Header({ Component }: { Component: React.ReactNode }) {
     const [greeting, setGreeting] = useState(getGreeting())
     const triggerRef = useRef<HTMLButtonElement>(null)
     const [triggerWidth, setTriggerWidth] = useState<number>(0)
@@ -63,7 +63,7 @@ export default function Header() {
         <div className="h-[8vh] w-full bg-green-500 flex flex-row items-center">
             <div className="h-full relative self-center w-[33%]"></div>
             <div className="h-full w-[33%]">
-                <h1 className="text-4xl font-black text-white justify-self-center self-center mt-[2%]">Harmoni.</h1>
+                {Component}
             </div>
             <div className="w-[33.4%]">
                 <DropdownMenu>
